@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.9.2
+
+**Fix: Breeze starts on firmware 14.42**
+- **1.9.1 quit before its code ran on firmware 14.42,** so launching it did nothing. This build starts and runs on 14.42.
+- **Rebuilt with a newer PS5 payload SDK** that knows firmware up to 14.42. The 1.9.1 build used an older SDK.
+- **`breeze.elf` changed too.** Use the one from this release, not the 1.9.1 one.
+- **Tested on firmware 14.42 only.** Older firmware uses the same startup path, but this release hasn't been run on them yet.
+- Otherwise the same as 1.9.1: Media app, same install steps. If Breeze still sits under Games, delete it and install again.
+
 ## 1.9.1
 
 **Breeze is a Media app now**
